@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# my stuff
+.venv/
+results/
+*.db3
+*.mcap
+*.zip
+/toolbox_walk[0-9]/
+data/toolbox_walk[0-9]/
